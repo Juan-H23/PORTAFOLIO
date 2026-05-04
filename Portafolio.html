@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Portafolio profesional de Desarrollador Full Stack - PHP, MySQL, Python, JavaScript, APIs REST">
+  <title>Portafolio | Desarrollador Full Stack</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo"> Juan Herrera - DevPortfolio</div>
+      <button class="menu-toggle" id="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+      <ul class="nav-links" id="nav-links-list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+ 
+  <section id="inicio" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="badge"><i class="fas fa-code"></i> Full Stack · QA Automation</span>
+        <h1>Construyo <span class="highlight">aplicaciones web</span> y automatizo procesos</h1>
+        <p>Especialista en CRUD (PHP+MySQL), integración API REST, scripts Python para QA y bases de datos relacionales. Enfoque en código limpio y buenas prácticas.</p>
+        <div class="btn-group">
+          <a href="#proyectos" class="btn btn-primary"><i class="fas fa-folder-open"></i> Ver proyectos</a>
+          <a href="#contacto" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Contactar</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-circle">
+          <i class="fas fa-database"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="stack">
+    <div class="container">
+      <h2 class="section-title">Stack Técnico</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><i class="fab fa-php"></i> PHP (MVC)</div>
+        <div class="skill-card"><i class="fas fa-database"></i> MySQL / SQL</div>
+        <div class="skill-card"><i class="fab fa-js"></i> JavaScript ES6+</div>
+        <div class="skill-card"><i class="fab fa-python"></i> Python (Scripting)</div>
+        <div class="skill-card"><i class="fas fa-cloud"></i> API REST</div>
+        <div class="skill-card"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+        <div class="skill-card"><i class="fas fa-check-circle"></i> QA / Testing</div>
+        <div class="skill-card"><i class="fas fa-code"></i> HTML5/CSS3</div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="proyectos">
+    <div class="container">
+      <h2 class="section-title">Proyectos Destacados</h2>
+      <div class="projects-grid">
+       
+        <div class="project-item">
+          <div class="project-img">
+            <i class="fas fa-table-list"></i>
+          </div>
+          <div class="project-info">
+            <h3>Aplicación Web CRUD (PHP + MySQL)</h3>
+            <p>Sistema completo de gestión con operaciones Create, Read, Update, Delete. Validación en cliente (JS) y servidor (PHP). Arquitectura MVC, separación de capas y control de versiones con Git.</p>
+            <div class="tech-stack">
+              <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML/CSS</span><span>MVC</span>
+            </div>
+            
+          </div>
+        </div>
+       
+        <div class="project-item">
+          <div class="project-img">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div class="project-info">
+            <h3>Automatización QA (Python + SQL)</h3>
+            <p>Scripts en Python con listas, diccionarios y funciones para procesar resultados de pruebas. Consultas SQL con JOINs, GROUP BY y filtros para validar integridad de datos post-despliegue. Debugging y documentación inline.</p>
+            <div class="tech-stack">
+              <span>Python</span><span>SQL</span><span>JOINs</span><span>QA</span><span>Scripting</span>
+            </div>
+            
+          </div>
+        </div>
+      
+        <div class="project-item">
+          <div class="project-img">
+            <i class="fas fa-cloud-arrow-up"></i>
+          </div>
+          <div class="project-info">
+            <h3>API REST Full Stack (JS + PHP)</h3>
+            <p>Consumo de APIs desde frontend con fetch() y async/await, actualización dinámica del DOM. Backend en PHP con endpoints REST que retornan JSON. Modularidad, manejo de errores y separación de capas.</p>
+            <div class="tech-stack">
+              <span>JavaScript ES6+</span><span>PHP</span><span>REST API</span><span>JSON</span><span>fetch</span>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contacto">
+    <div class="container about-contact">
+      <div class="about-wrapper">
+        <div class="about-text">
+          <h3>Desarrollador Full Stack & QA</h3>
+          <p><strong> Desarrollo de proyectos integrales</strong><br>
+           ◆ Aplicación web con CRUD completo (PHP + MySQL): implementación de validaciones, arquitectura MVC básica y control de versiones con Git, asegurando modularidad y buenas prácticas.<br>
+           ◆Scripts de Automatización QA (Python + SQL): uso de estructuras de datos avanzadas y consultas SQL complejas (JOINs, GROUP BY) para validar integridad de datos, reduciendo verificaciones manuales.<br>
+           ◆ Integración Frontend + Backend + API REST (JavaScript + PHP): consumo de APIs con fetch/async-await, endpoints en PHP con salida JSON, manejo de peticiones HTTP y actualización dinámica del DOM.</p>
+          <p><strong> Testing & QA:</strong> Pruebas funcionales, diseño de casos de prueba, documentación de bugs, ciclo de vida del defecto.</p>
+          <p><i class="fas fa-map-marker-alt"></i> Disponible para colaboraciones remotas · Proyectos open source y freelance.</p>
+        </div>
+        <div class="contact-links">
+          <h3><i class="fas fa-address-card"></i> Conectemos</h3>
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+            <a href="https://github.com/Juan-H23" target="_blank">https://github.com/Juan-H23</a>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+            <a href="https://www.linkedin.com/in/juan-diego-herrera-oviedo-02921438b/" target="_blank">linkedin.com/in/juan-diego-herrera-oviedo-02921438b/</a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:dev@portfolio.com">herreraoviedojuandiego@gmail.com</a>
+          </div>
+          <div style="margin-top: 1.5rem;">
+            <a href="\CV_Juan_Diego_Herrera.pdf" download="CV_Juan_Diego_Herrera.pdf" class="btn btn-primary" style="background:#2563eb; border:none; width:100%; justify-content:center;"><i class="fas fa-download"></i> Descargar CV técnico</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 - Desarrollador Full Stack | PHP · MySQL · Python · JavaScript · APIs REST</p>
+  </div>
+</footer>
+<script src="scripts.js" defer></script>
+
+</body>
+</html>
